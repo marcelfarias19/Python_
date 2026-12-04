@@ -1,6 +1,6 @@
 # faça um mini-sistema que utilize o interactive-help do python. O usuário vai digitar o comando e o manual vai aparecer, quando o usuário digitar a palavra "fim", O programa se encerrerá. obs: use cores.
-c = ('\033[m'
-     '\033[0;30;41m'     
+c = ('\033[m',
+     '\033[0;30;41m',     
      );
 
 def ajuda(com):
