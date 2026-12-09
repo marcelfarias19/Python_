@@ -75,10 +75,10 @@ print(f'as mulheres cadastradas foram: ', end=' ')
 for pessoa in mulheres_cadastro:
     print(f'{pessoa}', end=' ')
 print()
-
 print(f'A idade do mais velho: {m_velho}')
 print(f'A idade do mais novo : {m_novo}')
 print(f'A média das idades: {media_idade:.2f}')
+print('-'* 20)
 print('O nome das pessoas acima da média: ')
 for pessoa in lista:
     if pessoa['idade'] > media_idade:
@@ -86,5 +86,6 @@ for pessoa in lista:
 for p in acima_media:
     for k, v in p.items():
         print(f'{k} {v} , ', end=' ')
+    print()
 print()
-print('== PROGRAMA ENCERRADO ==')
+titulo('--PROGRAMA ENCERRADO--')
