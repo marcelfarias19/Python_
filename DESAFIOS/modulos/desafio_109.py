@@ -3,7 +3,7 @@
 from ex_109 import moeda
 
 n = float(input('Digite o preço: ')) 
-print(f'A metade de {moeda.moeda(n)} é {moeda.metade(n)}')
-print(f'O dobro de {moeda.moeda(n)} é {moeda.dobro(n)}')
-print(f'Aumentando 10%, temos {moeda.aumentar(n, 10)}')
-print(f'Diminuindo 13%, temos {moeda.reduzir(n, 13)}')
+print(f'A metade de {moeda.moeda(n)} é {moeda.metade(n, format=True)}')
+print(f'O dobro de {moeda.moeda(n)} é {moeda.dobro(n, format=True)}')
+print(f'Aumentando 10%, temos {moeda.aumentar(n, 10, format=True)}')
+print(f'Diminuindo 13%, temos {moeda.reduzir(n, 13, format=True)}')
