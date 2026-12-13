@@ -21,11 +21,10 @@ def moeda(preço=0, moeda= 'R$'):
 def resumo(preço=0, aum=0, red=0 , moeda='R$'):
     print('-='*20)
     print('RESUMO DO VALOR'.center(40))    
-    print('-='*20)
-    n = preço     
-    print(f'{"Preço analisando: ":<20} {moeda}{(n):.2f}'.replace('.', ','))
-    print(f'{"Metade do preço: ":<20} {moeda}{metade(n):.2f}'.replace('.', ','))
-    print(f'{"Dobro do preço: ":<20} {moeda}{dobro(n):.2f}'.replace('.', ','))
-    print(f'{"80% de aumento: ":<20} {moeda}{aumentar(n, aum):.2f}'.replace('.', ','))
-    print(f'{"35% de redução: ":<20} {moeda}{reduzir(n, red):.2f}'.replace('.', ','))
+    print('-='*20)     
+    print(f'{"Preço analisando: ":<20} {moeda}{(preço):.2f}'.replace('.', ','))
+    print(f'{"Metade do preço: ":<20} {moeda}{metade(preço):.2f}'.replace('.', ','))
+    print(f'{"Dobro do preço: ":<20} {moeda}{dobro(preço):.2f}'.replace('.', ','))
+    print(f'{"80% de aumento: ":<20} {moeda}{aumentar(preço, aum):.2f}'.replace('.', ','))
+    print(f'{"35% de redução: ":<20} {moeda}{reduzir(preço, red):.2f}'.replace('.', ','))
     print('-='*20)
