@@ -1,24 +1,6 @@
 marcel;40
-luka;63
-vivi;15
-lilo;26
-upon;45
-marcel;40
-lilo;23
-olio;16
-igor;56
-marcel;40
-lilo;23
-erik;36
-marcel;40
-lilo;56
-kiko;5
-VILMA LIMA;59
-Renato Magalhães;31
-hamus;16
-gaumo;56
-hegidio;19
-fedor limovit;23
-well;17
-jomas;42
-Bruno Almeida;20
+luka;26
+renato;19
+mimosa;15
+kelly almeida;40
+candy;35
