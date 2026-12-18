@@ -18,14 +18,14 @@ def menuPrincipal():
     opcao = 0    
     while True:
         try:
-            print('-='*20)
-            print('-- MENU PRINCIPAL --'.center(40))
-            print('-='*20)
+            print('-='*30)
+            print('-- MENU PRINCIPAL --'.center(60))
+            print('-='*30)
             print('\033[0;33m1 -\033[m \033[0;34mver pessoas cadastradas\033[m')
             print('\033[0;33m2 -\033[m \033[0;34mCadastrar nova pessoa\033[m')
             print('\033[0;33m3 -\033[m \033[0;34mDeletar pessoas\033[m')
             print('\033[0;33m4 -\033[m \033[0;34mSair do sistema\033[m')
-            print('-='*20)        
+            print('-='*30)        
             opcao = int(input('\033[0;33mSua opção: \033[m')) # Fazer tratamento de dados             
             
             if opcao == 1:
